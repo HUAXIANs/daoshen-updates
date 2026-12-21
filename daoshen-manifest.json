@@ -4,10 +4,10 @@
   "tag": "v1.3.0-r13",
   "payload_generation": "r13",
   "steam_build_id": "27503816",
-  "built_utc": "2026-12-21T16:36:23Z",
+  "built_utc": "2026-12-21T16:42:18Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 24833024,
-  "sha256": "B30FD753F0F1537F3B9DF5123D78B2D40BFA9F688393D6F3AB1CA146F1EE5F78",
+  "size": 24817664,
+  "sha256": "1FA1857B317D6D4C7C6B8894888E3FAE4ECE247F23EF3E3B93EDF2DA29C3723D",
   "built_in_localization": true,
   "built_in_hwid_privacy": true
 }
