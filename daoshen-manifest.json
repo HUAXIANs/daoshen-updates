@@ -1,13 +1,13 @@
 {
   "name": "DaoShenDS",
-  "version": "1.3.0",
-  "tag": "v1.3.0-r13",
-  "payload_generation": "r13",
+  "version": "1.3.1",
+  "tag": "v1.3.1-r14",
+  "payload_generation": "r14",
   "steam_build_id": "27503816",
-  "built_utc": "2026-12-21T16:58:08Z",
+  "built_utc": "2026-12-21T17:37:45Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 25147904,
-  "sha256": "A3FB11E8BE9A54E302494AC18F8B5FF6E19DD96BED961FF524896495D4FC388C",
+  "size": 11862528,
+  "sha256": "E69FF7F6A14619B81BF0F45631DC8E41FA2260D7BA6790625C6CEA5F1CFC5A2F",
   "built_in_localization": true,
   "built_in_hwid_privacy": true
 }
