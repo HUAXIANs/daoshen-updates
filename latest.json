@@ -1,10 +1,10 @@
 {
-  "version": "1.3.1",
-  "tag": "v1.3.1-r14",
-  "published_utc": "2026-12-21T17:37:45Z",
+  "version": "1.3.2",
+  "tag": "v1.3.2-r15",
+  "published_utc": "2026-12-21T20:50:37Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 11862528,
-  "sha256": "E69FF7F6A14619B81BF0F45631DC8E41FA2260D7BA6790625C6CEA5F1CFC5A2F",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.3.1-r14/DaoShenDS.exe",
-  "notes_zh": "盗神 · DAOSHEN 商业单文件一体化旗舰版（内置 6000.3.29f1 完整汉化丝滑直启 / 八维极致过机器码与卡密自免疫 / 零延迟骨骼与动态全NPC适配）"
+  "size": 12121600,
+  "sha256": "654558474985432D310F3FF4F6B2BC98F3510BFDC6834B5DF247D4BD204D6E8E",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.3.2-r15/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN 商业单文件一体化旗舰版（Unity 6000.3.29f1 原生内置 StringTable + DynamicOS SDF 全中文渲染 / 零改磁盘文件 EAC 联机全兼容 / 全维过机器码与卡密自免疫）"
 }
