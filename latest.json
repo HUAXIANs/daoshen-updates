@@ -1,0 +1,10 @@
+{
+  "version": "1.2.0",
+  "tag": "v1.2.0-r12",
+  "published_utc": "2026-12-21T14:50:40Z",
+  "exe_name": "DaoShenDS.exe",
+  "size": 10671616,
+  "sha256": "C5A6018D878151F68E5FA08588A9722B709B6A3786C4745CE23255EB776A3CE1",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.2.0-r12/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN 商业单文件完整封装版（零外部依赖 / 150% DPI 多语言八角桌面启动器 / 零延迟骨骼与动态全NPC适配）"
+}
