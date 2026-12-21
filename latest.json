@@ -1,10 +1,10 @@
 {
-  "version": "1.3.3",
-  "tag": "v1.3.3-r16",
-  "published_utc": "2026-12-21T21:33:31Z",
+  "version": "1.3.4",
+  "tag": "v1.3.4-r17",
+  "published_utc": "2026-12-21T23:32:11Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 12196352,
-  "sha256": "212FE0D1D5C387EB7F2C7CB355ED0C36686545215C92F9FE24846911DA49D669",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.3.3-r16/DaoShenDS.exe",
-  "notes_zh": "盗神 · DAOSHEN 商业单文件一体化旗舰版（修复 Unity 6000.3.29f1 TMP 动态图集 Texture2D::Reinitialize SharedImageData* 初始化闪退 / 原生内置中文 / 零改磁盘文件 EAC 联机全兼容 / 全维过机器码）"
+  "size": 12125696,
+  "sha256": "C3E88E42136E7BEDBF115163AAC26B2BB1013399EFE1D8B21739F443CCA93E76",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.3.4-r17/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN 商业单文件一体化旗舰版（内置 6000.3.29f1 完整汉化丝滑直启 / 八维极致过机器码与卡密自免疫 / 零延迟骨骼与动态全NPC适配）"
 }
