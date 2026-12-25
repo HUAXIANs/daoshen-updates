@@ -1,18 +1,18 @@
 {
   "name": "DaoShenDS",
-  "version": "1.6.3",
-  "tag": "v1.6.3-r31",
-  "payload_generation": "r31",
+  "version": "1.6.4",
+  "tag": "v1.6.4-r32",
+  "payload_generation": "r32",
   "steam_build_id": "27650318",
-  "built_utc": "2026-12-25T05:59:41Z",
+  "built_utc": "2026-12-25T08:14:52Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 19612672,
-  "sha256": "0AE35923903C1B6C132A48ECE030CA39F120E0FFA84DFF5183DAA2048A5CE9E7",
+  "size": 19514880,
+  "sha256": "DD2EC38C41A5ABF88C8C2E7D84103C0DB59573E368615E1F507638C9261DC165",
   "built_in_localization": true,
   "built_in_hwid_privacy": true,
   "cloud_hosted_payload": true,
-  "payload_raw_size": 4019200,
-  "payload_raw_sha256": "B66C6EB0ABCD8E71B6E4934EA271A01A0251EEB896ED37EDED7C9A890B2CCFC4",
-  "payload_wire_size": 2439585,
-  "payload_wire_sha256": "AE3A2FE13FE140854E163E92487D860FC0FE5E55C0151A609DF198D5E3E8F089"
+  "payload_raw_size": 4025856,
+  "payload_raw_sha256": "0CFC15E3069874C69C5798A57B18DA02F0E9C3DF11E45DCAAA85209CE65EFEC0",
+  "payload_wire_size": 2443758,
+  "payload_wire_sha256": "828CB86ADA0C9178DB50A40BC95485DA7A1A3FFD487DC69BFC400E42D3F468DA"
 }

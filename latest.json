@@ -1,10 +1,10 @@
 {
-  "version": "1.6.3",
-  "tag": "v1.6.3-r31",
-  "published_utc": "2026-12-25T05:59:41Z",
+  "version": "1.6.4",
+  "tag": "v1.6.4-r32",
+  "published_utc": "2026-12-25T08:14:52Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 19612672,
-  "sha256": "0AE35923903C1B6C132A48ECE030CA39F120E0FFA84DFF5183DAA2048A5CE9E7",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.3-r31/DaoShenDS.exe",
-  "notes_zh": "盗神 · DAOSHEN v1.6.3 商业单文件旗舰版（Steam Build 27650318 完整适配 / 全维防封零暴露五层加固 / 换肤零闪烁与持枪首帧零异常 / 120Hz 纯物理自瞄零注入 / 曜金黑曜立体皇冠徽章灵动ImGui前端 / Win10-Win11全机器兼容）"
+  "size": 19514880,
+  "sha256": "DD2EC38C41A5ABF88C8C2E7D84103C0DB59573E368615E1F507638C9261DC165",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.4-r32/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN v1.6.4 商业单文件旗舰版（Steam Build 27650318 完整适配 / 全维防封零暴露五层加固 / 换肤零闪烁与持枪首帧零异常 / 120Hz 纯物理自瞄零注入 / 曜金黑曜立体皇冠徽章灵动ImGui前端 / Win10-Win11全机器兼容）"
 }
