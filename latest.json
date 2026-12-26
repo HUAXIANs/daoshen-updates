@@ -1,10 +1,10 @@
 {
-  "version": "1.6.5",
-  "tag": "v1.6.5-r33",
-  "published_utc": "2026-12-25T15:54:19Z",
+  "version": "1.6.6",
+  "tag": "v1.6.6-r34",
+  "published_utc": "2026-12-26T06:46:16Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 21754368,
-  "sha256": "72B6B92C8E87896749CDB38BB2C81E2D97509EDDE87AEA5B26F984155215E2B7",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.5-r33/DaoShenDS.exe",
-  "notes_zh": "盗神 · DAOSHEN v1.6.5 商业单文件旗舰版（Steam Build 27650318 完整适配 / 内核符号链隐藏与崩溃熔断自清 / 全维机器码与SQLite深度痕迹清理 / 120Hz三维球面瞬锁头颅自瞄 / 720p-4K全分辨率高清加粗字体前端 / Win10-Win11网吧全兼容）"
+  "size": 22047744,
+  "sha256": "4F9206BF2E7A410876A95C24D5F198C9785A9A27D4A7AD1A5A34B6FCD0DB8D5B",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.6-r34/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN v1.6.6 商业单文件旗舰版（Steam Build 27672270 全量适配 / 5152词条原生汉化增量同步 / 内核符号链隐藏与崩溃熔断自清 / 全维机器码与SQLite深度痕迹清理 / 120Hz三维球面瞬锁头颅自瞄 / 720p-4K全分辨率高清加粗字体前端 / Win10-Win11网吧全兼容）"
 }
