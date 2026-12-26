@@ -1,10 +1,10 @@
 {
-  "version": "1.6.6",
-  "tag": "v1.6.6-r35",
-  "published_utc": "2026-12-26T08:35:24Z",
+  "version": "1.6.7",
+  "tag": "v1.6.7-r36",
+  "published_utc": "2026-12-26T10:27:07Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 22199296,
-  "sha256": "89403C2848B3EE9E5DAC01F802F764F1DC3F09DDFB7DB7B68EACDDD8762ECA9B",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.6-r35/DaoShenDS.exe",
-  "notes_zh": "盗神 · DAOSHEN v1.6.6 商业单文件旗舰版（Steam Build 27672270 全量适配 / 根治 E-0904 背枪槽多变体换肤崩溃 / 5152词条原生汉化增量同步 / 内核符号链隐藏与崩溃熔断自清 / 全维机器码与SQLite深度痕迹清理 / 120Hz三维球面瞬锁头颅自瞄与分档同步 / 720p-4K全分辨率高清加粗字体前端 / Win10-Win11网吧全兼容）"
+  "size": 21765632,
+  "sha256": "2F55777BBCE2C0122FC779883EFB591DEA606E7B546AE43169292321355EBA2B",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.7-r36/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN v1.6.7 商业单文件旗舰版（Steam Build 27672270 全量适配 / 无敌狂暴主宰套件：全枪械原生全自动连发、180°广角全向静默追踪+服务端视角同步、120Hz零注入纯内存瞬发扳机、100%闪光震撼免疫与战术鹰眼越肩视野 / 网关防本地代理劫持与WinHTTP反Hook加固 / 根治E-0904背枪槽多变体换肤崩溃 / 5152词条原生汉化 / 内核符号链隐藏与崩溃熔断自清 / Win10-Win11网吧全兼容）"
 }
