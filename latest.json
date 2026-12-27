@@ -1,10 +1,10 @@
 {
   "version": "1.6.9",
-  "tag": "v1.6.9-r39",
-  "published_utc": "2026-12-26T19:23:05Z",
+  "tag": "v1.6.9-r40",
+  "published_utc": "2026-12-27T02:34:06Z",
   "exe_name": "DaoShenDS.exe",
   "size": 25345024,
   "sha256": "0C202A867600BBFE2412D197B31E761FAE799FDF78B6B431FC345AC321EAA6C5",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r39/DaoShenDS.exe",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r40/DaoShenDS.exe",
   "notes_zh": "盗神 · DAOSHEN v1.6.9 商业单文件旗舰版（Steam Build 27672270 全量适配 / 内核 Winsock AFD 1MB 零拷贝 UDP 缓冲 + pacer.sys DSCP 46 EF Wi-Fi 6E WMM 硬件高优队列 + Clash Verge 服务级 Wintun 自动纳管 + 俄欧 EdgeCenter 加速探针 / 实时内核 mssmbios RSMB 同步与 EDID 旋转 / 游戏目录 EAC 完整性自动修复 / 120Hz 半自动满速连发与幂等静默视角同步 / 5152词条原生汉化一键还原 / Win10-Win11 网吧全兼容）"
 }
