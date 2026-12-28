@@ -1,10 +1,10 @@
 {
   "version": "1.6.9",
-  "tag": "v1.6.9-r43",
-  "published_utc": "2026-12-27T17:51:13Z",
+  "tag": "v1.6.9-r44",
+  "published_utc": "2026-12-28T04:11:27Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 25506816,
-  "sha256": "49C94365568F54B65746213BAF072251177A54FDBE2B5F8F01534C6B88EC8CA8",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r43/DaoShenDS.exe",
-  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r43) 商业单文件旗舰版（Steam Build 27672270 全量适配 / 120Hz 原生 Physics.RaycastNonAlloc 透墙遮挡真值过滤 / 360° 防甩屏静默反偷袭瞬杀与敌方枪口锁定激光预警 / 原生木桩 NPC 免扰专杀真人 / 120Hz 半自动满速连发与幂等静默视角同步 / 5152词条原生汉化一键还原 / Win10-Win11 网吧全兼容）"
+  "size": 25479168,
+  "sha256": "F2B9A41908038CBBCFCB928DAB2B9C9EFD0FCAA459FEC74680AA0778BC6D3B50",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r44/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r44) 商业单文件旗舰版（Steam Build 27672270 全量适配 / 120Hz 原生 Physics.RaycastNonAlloc 透墙遮挡真值过滤 / 360° 防甩屏静默反偷袭瞬杀与敌方枪口锁定激光预警 / 原生木桩 NPC 免扰专杀真人 / 120Hz 半自动满速连发与幂等静默视角同步 / 5152词条原生汉化一键还原 / Win10-Win11 网吧全兼容）"
 }
