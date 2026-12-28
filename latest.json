@@ -1,10 +1,10 @@
 {
   "version": "1.6.9",
-  "tag": "v1.6.9-r47",
-  "published_utc": "2026-12-28T10:40:17Z",
+  "tag": "v1.6.9-r48",
+  "published_utc": "2026-12-28T17:22:05Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 25286656,
-  "sha256": "E2DBDC58AACFFE65B40C5F0B9D66C7824377EB763DD8629AC2B0D70CCE88B060",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r47/DaoShenDS.exe",
-  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r47) 商业单文件旗舰版（Steam Build 27672270 全量适配 / 服务端 SkeletonHitBox (-0.036m) 零偏差头部球心直锁 / BattleCameraModel 零视差吊臂同步 / 高速载具乘员 120Hz 子帧相位桥接 / 匿名玩家精准识别 / 可穿透掩体直穿与无遮挡威胁优先分级 / 5152词条原生汉化一键还原 / Win10-Win11 网吧全兼容）"
+  "size": 25477632,
+  "sha256": "69476E81398A2BAE9CB09716C1A1D6D28E2E65A0E0EA060B6439F4CD4B368433",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r48/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r48) 商业单文件旗舰版（Steam Build 27672270 全量适配 / 服务端 SkeletonHitBox (-0.036m) 零偏差头部球心直锁 / BattleCameraModel 零视差吊臂同步 / 高速载具乘员 120Hz 子帧相位桥接 / 匿名玩家精准识别 / 可穿透掩体直穿与无遮挡威胁优先分级 / 5152词条原生汉化一键还原 / Win10-Win11 网吧全兼容）"
 }
