@@ -1,10 +1,10 @@
 {
   "version": "1.6.9",
-  "tag": "v1.6.9-r45",
-  "published_utc": "2026-12-28T06:10:44Z",
+  "tag": "v1.6.9-r46",
+  "published_utc": "2026-12-28T07:10:05Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 25371136,
-  "sha256": "50F73DA8BD2E6994745ACDDEC1B14B5EBC64161537B7439D4265221BD121B4CB",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r45/DaoShenDS.exe",
-  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r45) 商业单文件旗舰版（Steam Build 27672270 全量适配 / 冲锋枪与突击步枪联机弹道直穿碰撞体校准、零60Hz开镜震荡、全屏65°锁定与距离自适应面颌散布锚点 / 120Hz 原生 Physics.RaycastNonAlloc 透墙遮挡真值过滤 / 360° 防甩屏静默反偷袭与激光预警 / 5152词条原生汉化一键还原 / Win10-Win11 网吧全兼容）"
+  "size": 25316352,
+  "sha256": "BB3910EA266365D9B06287DEDDFBD0AFE3882058492441317C84934C2F3DF1DB",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r46/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r46) 商业单文件旗舰版（Steam Build 27672270 全量适配 / lez.xkzw 真实视距上限与单帧队列防饿死遮挡判定修复 / 第三人称相机吊臂基向量零视差锁定 / 冲锋枪与步枪全屏65°锁定及后方反偷袭同步归位 / M249与全自动面颌散布锚点 / 5152词条原生汉化一键还原 / Win10-Win11 网吧全兼容）"
 }
