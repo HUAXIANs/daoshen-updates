@@ -1,10 +1,10 @@
 {
   "version": "1.6.9",
-  "tag": "v1.6.9-r49",
-  "published_utc": "2026-12-28T18:44:24Z",
+  "tag": "v1.6.9-r50",
+  "published_utc": "2026-12-28T19:54:09Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 25640960,
-  "sha256": "B8E3319BF22B09AD79BDD83881B54C1F661FCEF15D6622995882357E6E236E9B",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r49/DaoShenDS.exe",
-  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r49) 商业单文件旗舰版（Steam Build 27672270 全量适配 / 柜内藏身敌人 26 关节全透视与退订保持 / 旅馆赌桌提前 15s 服务端真值直读与下一号码预测 / 服务端 SkeletonHitBox (-0.036m) 零偏差头部球心直锁 / 162km/h 载具 120Hz 子帧桥接 / 5152词条原生汉化一键还原 / Win10-Win11 网吧全兼容）"
+  "size": 27872256,
+  "sha256": "3DBB8511082B703C9AB4BD233FB74EEA5A975BD190FCD1C44C6CA969D4DF4684",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r50/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r50) 商业单文件旗舰版（Steam Build 27672270 全量适配 / 柜内藏身敌人 26 关节全透视与退订保持 / 旅馆赌桌提前 15s 服务端真值直读与下一号码预测 / 服务端 SkeletonHitBox (-0.036m) 零偏差头部球心直锁 / 162km/h 载具 120Hz 子帧桥接 / 5152词条原生汉化一键还原 / Win10-Win11 网吧全兼容）"
 }
