@@ -1,10 +1,10 @@
 {
   "version": "1.6.9",
-  "tag": "v1.6.9-r51",
-  "published_utc": "2026-12-28T23:33:38Z",
+  "tag": "v1.6.9-r52",
+  "published_utc": "2026-12-29T06:19:56Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 30868992,
-  "sha256": "D40F233F88C11E2E48C26924A853CBF32CEFCB8A7C8075AA118D417039D17453",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r51/DaoShenDS.exe",
-  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r51) 商业单文件旗舰版（Steam Build 27672270 全量适配 / 芯片级 TPM 2.0 EK 0x81010001-0x81010002 与五驱内核物理内存 UUID-序列号-永久MAC-GPU UUID 全维伪装及一键出厂还原 / 默认锁身+热键锁头千赫兹零偏移焊死锁定 / 柜内藏人透视 / 旅馆赌桌预测 / 5152词条原生汉化）"
+  "size": 31888384,
+  "sha256": "9533C1D9C553EE38006454890EC696F9A4EE6446A3BCB311CA1C0C37E62DB975",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r52/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r52) 商业单文件旗舰版（全系 Win10 1809-22H2/LTSC 与 Win11 21H2-25H2 100% 兼容 / ntoskrnl UEFI 物理 DRAM + mssmbios 池缓存双路 SMBIOS UUID-主板-内存条直改 / AMD fTPM + Intel PTT RSA-ECC 双芯片 EK 与六驱物理内存全维伪装及一键出厂还原 / 千赫兹零偏移锁身+热键锁头）"
 }
