@@ -1,10 +1,10 @@
 {
   "version": "1.6.9",
-  "tag": "v1.6.9-r52",
-  "published_utc": "2026-12-29T06:19:56Z",
+  "tag": "v1.6.9-r53",
+  "published_utc": "2026-12-29T19:40:21Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 31888384,
-  "sha256": "9533C1D9C553EE38006454890EC696F9A4EE6446A3BCB311CA1C0C37E62DB975",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r52/DaoShenDS.exe",
-  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r52) 商业单文件旗舰版（全系 Win10 1809-22H2/LTSC 与 Win11 21H2-25H2 100% 兼容 / ntoskrnl UEFI 物理 DRAM + mssmbios 池缓存双路 SMBIOS UUID-主板-内存条直改 / AMD fTPM + Intel PTT RSA-ECC 双芯片 EK 与六驱物理内存全维伪装及一键出厂还原 / 千赫兹零偏移锁身+热键锁头）"
+  "size": 31445504,
+  "sha256": "22B39CD61949535CC9250F2AE60F188438BD940D85DCCBD0B383571F521F411F",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r53/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r53) 商业单文件旗舰版（Steam Build 27754565 全链路指令级同步适配 / 全系 Win10 1809-22H2/LTSC 与 Win11 21H2-25H2 100% 兼容 / 千赫兹零偏移锁身+热键锁头 / 724 款衣橱零回滚换肤与 5361 词条原生中文）"
 }
