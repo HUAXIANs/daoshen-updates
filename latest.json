@@ -1,10 +1,10 @@
 {
   "version": "1.6.9",
-  "tag": "v1.6.9-r54",
-  "published_utc": "2026-12-29T21:12:10Z",
+  "tag": "v1.6.9-r55",
+  "published_utc": "2026-12-30T08:55:45Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 31534080,
-  "sha256": "55AC26F249036857D20D2BD7A65DB4C206AD8ADC3F56324CF4164A268AA2C793",
-  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r54/DaoShenDS.exe",
-  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r54) 商业单文件旗舰版（Steam Build 27754565 全链路指令级同步适配 / 全系 Win10 1809-22H2/LTSC 与 Win11 21H2-25H2 100% 兼容 / 千赫兹零偏移锁身+热键锁头 / 724 款衣橱零回滚换肤与 5361 词条原生中文）"
+  "size": 32210432,
+  "sha256": "84B663C41BCD7A96C2D724920CDD137B7F35BD605D752B65CF123E88F407827A",
+  "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r55/DaoShenDS.exe",
+  "notes_zh": "盗神 · DAOSHEN v1.6.9 (r55) 商业单文件旗舰版（Steam Build 27754565 全链路指令级同步适配 / 全系 Win10 1809-22H2/LTSC 与 Win11 21H2-25H2 100% 兼容 / 千赫兹零偏移锁身+热键锁头 / 724 款衣橱零回滚换肤与 5361 词条原生中文）"
 }
