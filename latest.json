@@ -1,10 +1,10 @@
 {
   "version": "1.6.9",
   "tag": "v1.6.9-r56",
-  "published_utc": "2026-12-30T18:38:09Z",
+  "published_utc": "2027-01-02T07:23:50Z",
   "exe_name": "DaoShenDS.exe",
-  "size": 31499776,
-  "sha256": "3D28F5687479DFF1CB3FD1A334B591C91CEB52B737DD7D3F8CEB7CF755C3FEFA",
+  "size": 32185856,
+  "sha256": "B1FCC812D5D1D49C108454E3BF4C8E29466BAEE27730F59E283BA76C8B61531F",
   "download_url": "https://github.com/HUAXIANs/daoshen-updates/releases/download/v1.6.9-r56/DaoShenDS.exe",
   "notes_zh": "盗神 · DAOSHEN v1.6.9 (r56) 商业单文件旗舰版（Steam Build 27754565 全链路指令级同步适配 / 全系 Win10 1809-22H2/LTSC 与 Win11 21H2-25H2 100% 兼容 / 千赫兹零偏移锁身+热键锁头 / 724 款衣橱零回滚换肤与 5361 词条原生中文）"
 }
